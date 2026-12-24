@@ -1,0 +1,4 @@
+src/
+build.py
+.DS_Store
+.claude/
